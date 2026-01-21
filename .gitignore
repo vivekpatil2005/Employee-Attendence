@@ -1,0 +1,10 @@
+target/
+out/
+web-out/
+*.db
+*.log
+.idea/
+*.class
+*.jar
+node_modules/
+*.iml

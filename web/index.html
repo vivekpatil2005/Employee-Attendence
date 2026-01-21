@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Employee Attendance</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <h1>Employee Attendance</h1>
+  <div id="app">
+    <section>
+      <h2>Add Employee</h2>
+      <input id="name" placeholder="Name" />
+      <input id="dept" placeholder="Department" />
+      <button id="add">Add</button>
+    </section>
+
+    <section>
+      <h2>Employees</h2>
+      <ul id="employees"></ul>
+    </section>
+
+    <section>
+      <h2>Actions</h2>
+      <input id="empId" placeholder="Employee id" />
+      <button id="checkin">Check-in</button>
+      <button id="checkout">Check-out</button>
+    </section>
+
+    <section>
+      <h2>Report</h2>
+      <input id="start" placeholder="YYYY-MM-DD" />
+      <input id="end" placeholder="YYYY-MM-DD" />
+      <button id="report">Get</button>
+      <button id="exportCsv">Export CSV</button>
+      <ul id="reportList"></ul>
+    </section>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
